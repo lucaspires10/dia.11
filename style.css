@@ -1,0 +1,51 @@
+body {
+  background: linear-gradient(250deg, #555, #556, #554);
+  text-align: center;
+  color: rgb(218, 218, 218);
+}
+#quadrado {
+  outline: 3px solid #555;
+  background-color: #2b2936;
+  width: 160px;
+  padding: 25px;
+  border-radius: 40px;
+
+  margin: 0 auto;
+  height: 470px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+#quadrado-vermelho {
+  outline: 1px solid rgb(0, 0, 0);
+  border-radius: 50px;
+  background-color: red;
+  height: 100px;
+  width: 100px;
+  margin: 0 auto;
+  margin-bottom: 65px;
+}
+
+#quadrado-amarelo {
+  outline: 1px solid rgb(0, 0, 0);
+  border-radius: 50px;
+  background-color: rgb(208, 255, 0);
+  height: 100px;
+  width: 100px;
+  margin: 0 auto;
+  margin-bottom: 65px;
+}
+#quadrado-verde {
+  outline: 1px solid rgb(17, 17, 17);
+  border-radius: 50px;
+  background-color: rgb(3, 182, 24);
+  height: 100px;
+  width: 100px;
+  margin: 0 auto;
+  margin-bottom: 65px;
+}
+#poste {
+  outline: 1px solid #555;
+  width: 15px;
+  margin: 0 auto;
+  height: 60px;
+  background: #2b2936;
+}
