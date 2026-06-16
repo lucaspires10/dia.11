@@ -1,15 +1,25 @@
 <html>
   <head>
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
     <title>Semáforo</title>
   </head>
   <body>
     <h1>🚦Semáforo Interativo🚦</h1>
     <h4>Clique em uma luz para acende-la!</h4>
     <div id="quadrado">
-      <div id="quadrado-vermelho"></div>
-      <div id="quadrado-amarelo"></div>
-      <div id="quadrado-verde"></div>
+      <div
+        id="quadrado-vermelho"
+        onclick="acender('quadrado-vermelho', 'circulo-vermelho-aceso')"
+      ></div>
+      <div
+        id="quadrado-amarelo"
+        onclick="acender('quadrado-amarelo', 'circulo-amarelo-aceso')"
+      ></div>
+      <div
+        id="quadrado-verde"
+        onclick="acender('quadrado-verde', 'circulo-verde-aceso')"
+      ></div>
     </div>
     <div id="poste"></div>
     <h3>Clique em uma Luz ☝🏼</h3>
